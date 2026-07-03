@@ -44,7 +44,7 @@ This doc is the **single source of truth for what the team is working on right n
 - **Integrations** — Canonical GitHub surface + BYOK provider keys + integration catalog
 
 ### Design system ✅
-- Cursor-inspired dark UI (Geist Sans)
+- Composer-first dark UI (Geist Sans)
 - Text tokens: `text-foreground`, `text-subtle`, `text-dim` (fixed `text-secondary` collision bug)
 - Unified status labels via `lib/status.ts`
 - **Aomi logo mark** in sidebar, Build header, favicon (`components/brand/aomi-logo.tsx`)
@@ -175,7 +175,7 @@ pnpm lint && pnpm build   # CI checks
 | Date | Update |
 |---|---|
 | 2026-07-02 | Initial mock portal scaffold |
-| 2026-07-03 | Cursor design system, Build P0, Transactions |
+| 2026-07-03 | Design system, Build P0, Transactions |
 | 2026-07-03 | Text token fix, status vocabulary |
 | 2026-07-03 | Sprint: observability, agents, deploy loop, settings hub, logs, projects |
 | 2026-07-03 | Billing expansion, Aomi logo branding, STATUS.md for team |

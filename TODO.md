@@ -14,7 +14,7 @@ Use this as the execution source of truth. Keep completed work checked, append n
 - [x] Copy `globals.css` foundation into portal
 - [x] Install Geist package (Sans + Mono)
 - [x] Set root layout to dark mode + Geist variables
-- [x] Cursor-inspired design system (sans UI, composer surfaces, panel utilities)
+- [x] Composer-first design system (sans UI, composer surfaces, panel utilities)
 - [x] Text token ladder (`text-foreground`, `text-subtle`, `text-dim`) — fixed bg/text collision
 - [x] Install core shadcn dependencies (`cva`, `clsx`, `tailwind-merge`, Radix)
 - [x] Create `src/lib/utils.ts` with `cn()` helper
@@ -93,7 +93,7 @@ Use this as the execution source of truth. Keep completed work checked, append n
 - [x] Add bottom helper hint text and keyboard affordances (⇧Tab)
 - [x] Add `Customize` panel mode with tabs (Plugins, MCPs, Skills, Subagents, Rules, Commands, Hooks)
 - [x] Add Marketplace browse CTA and empty-state cards
-- [x] Cursor-inspired visual identity (sans, composer, panels)
+- [x] Composer-first visual identity (sans, composer, panels)
 
 ---
 

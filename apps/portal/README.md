@@ -2,6 +2,8 @@
 
 Developer control plane for autonomous AI agents and onchain apps — **build.aomi.dev**
 
+> **Full platform docs:** see the repo root [`README.md`](../../README.md) for architecture diagrams, Aomi ecosystem context, and how Build fits with `aomi`, `product-mono`, and `aomi-sdk`.
+
 Mock-first Next.js portal for the full operator lifecycle:
 
 `Build → Deploy → Transactions → Observe → Manage`

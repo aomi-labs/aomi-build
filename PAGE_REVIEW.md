@@ -64,7 +64,7 @@
 **Should do:** Heart of the product — describe → generate → review → hand off to Deploy.
 
 **Does today:**
-- Cursor-inspired immersive shell (no dashboard sidebar)
+- Immersive build shell (no dashboard sidebar)
 - Composer with workspace/runtime/model dropdowns and attach menu
 - Template gallery (8 templates) on empty state
 - Session rail with clickable Recent sessions (loads mock threads)
@@ -394,7 +394,7 @@
 3. **API client:** No `lib/api/` yet — blocks M8
 4. **Auth:** No session guard — all routes public
 5. **Mobile:** Build fixed; Operate tables need card fallbacks
-6. **Design system:** Cursor-inspired sans UI shipped; text tokens fixed (`text-subtle`, `text-dim`)
+6. **Design system:** Composer-first sans UI shipped; text tokens fixed (`text-subtle`, `text-dim`)
 7. **Status vocabulary:** Unified via `lib/status.ts` on Build/Deploy/Transactions/Projects/Agents/Dashboard
 
 ---

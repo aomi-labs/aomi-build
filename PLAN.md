@@ -52,7 +52,7 @@ Operational lifecycle:
 
 **Foundation**
 - Next.js 16 + React 19 + Tailwind 4 + shadcn/Radix foundation
-- Cursor-inspired design system (Geist Sans, dark surfaces, composer UX)
+- Composer-first design system (Geist Sans, dark surfaces, agent shell UX)
 - Text token ladder: `text-foreground`, `text-subtle`, `text-dim`, `text-muted-foreground`
 - Unified status vocabulary via `lib/status.ts` (queued, running, healthy, failed, etc.)
 - Global layout shell: `sidebar`, `header`, `dashboard-layout`, immersive `build-layout`
@@ -390,7 +390,7 @@ apps/portal/src/
 3. Build remains central workflow surface (immersive layout, no dashboard sidebar).
 4. Keep mock-first iteration but architect for typed API integration.
 5. Reuse existing implementation where possible; evolve don't rewrite.
-6. **2026-07-03:** Pivoted design from terminal/Geist Mono to Cursor-inspired sans UI.
+6. **2026-07-03:** Pivoted design from terminal/Geist Mono to composer-first sans UI.
 7. **2026-07-03:** Fixed text token collision (`text-secondary` was rendering as bg color `#252526`).
 8. **2026-07-03:** Unified status vocabulary via `lib/status.ts` across surfaces.
 
@@ -414,7 +414,7 @@ apps/portal/src/
 | 2026-07-02 | Initial plan created |
 | 2026-07-02 | Mock UI scaffold implemented for existing routes |
 | 2026-07-02 | Plan upgraded to workflow-first, transactions-first architecture |
-| 2026-07-03 | Cursor-inspired design system; Build P0 (sessions, templates, stream, handoff) |
+| 2026-07-03 | Composer-first design system; Build P0 (sessions, templates, stream, handoff) |
 | 2026-07-03 | Transactions + Agents routes shipped; IA sidebar complete |
 | 2026-07-03 | Status vocabulary unified; text token fix; PAGE_REVIEW.md added |
 | 2026-07-03 | Billing expansion, Aomi logo branding, STATUS.md for team sync |

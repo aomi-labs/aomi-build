@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Aomi Build Portal
 
-## Getting Started
+Developer control plane for autonomous AI agents and onchain apps — **build.aomi.dev**
 
-First, run the development server:
+Mock-first Next.js portal for the full operator lifecycle:
+
+`Build → Deploy → Transactions → Observe → Manage`
+
+## Team docs (start here)
+
+| Doc | Purpose |
+|---|---|
+| **[`STATUS.md`](../../STATUS.md)** | **Team sync** — what's shipped, who's working on what, gaps |
+| [`PLAN.md`](../../PLAN.md) | Product vision, IA, milestones |
+| [`TODO.md`](../../TODO.md) | Execution checklist |
+| [`PAGE_REVIEW.md`](../../PAGE_REVIEW.md) | Per-route product audit |
+
+## Stack
+
+- Next.js 16 (App Router) · React 19 · Tailwind CSS 4 · shadcn/ui + Radix · Geist Sans
+
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+cd apps/portal
+pnpm install
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Description |
+|---|---|
+| `pnpm dev` | Start dev server |
+| `pnpm build` | Production build |
+| `pnpm lint` | ESLint |
 
-## Learn More
+## Routes (23)
 
-To learn more about Next.js, take a look at the following resources:
+| Section | Routes |
+|---|---|
+| Overview | `/` |
+| Build | `/build`, `/projects`, `/projects/[id]`, `/deploy`, `/deploy/[id]` |
+| Operate | `/transactions`, `/transactions/[id]`, `/observability`, `/usage`, `/agents`, `/agents/[id]`, `/logs` |
+| Account | `/integrations`, `/settings`, `/settings/general`, `/settings/secrets`, `/settings/billing`, `/settings/bots`, `/settings/wallets`, `/settings/notifications`, `/settings/appearance`, `/settings/observability`, `/settings/danger` |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Key directories
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
+  app/                    # Routes
+  components/
+    brand/aomi-logo.tsx   # Logo mark + wordmark lockup
+    build/                # Composer, stream, templates, session rail
+    deploy/               # Timeline, rollback, create dialog
+    observability/        # Runtime dashboard
+    logs/                 # Log explorer
+    settings/             # Settings hub, sub-nav, layout
+    layout/               # Dashboard + Build shells, sidebar
+  lib/domains/            # Typed mock modules (agents, billing, logs, …)
+  lib/status.ts           # Canonical status labels
+```
 
-## Deploy on Vercel
+## Branding
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Logo mark: `public/assets/images/aomi-mark.svg`
+- Component: `<AomiLogo />` — used in sidebar (top-left), Build header, favicon
+- Sourced from `aomi/apps/portal` monorepo asset
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Design tokens
+
+- `text-foreground`, `text-subtle`, `text-dim` — do **not** use `text-secondary` for muted text
+- Status: `formatStatusLabel()` / `statusBadgeVariant()` from `lib/status.ts`
+
+## Maturity snapshot
+
+| Surface | Status |
+|---|---|
+| Build + Transactions | Strong mock |
+| Deploy ↔ Agent ↔ Tx loop | Wired |
+| Billing | Expanded mock (plan, invoices, payment) |
+| Usage | Partial (trends empty) |
+| Backend | Not wired — see `STATUS.md` for Han's API targets |
